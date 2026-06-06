@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtualenv
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Vector store / data artifacts
+chroma_db/
+data/docs/*
+!data/docs/.gitkeep
+
+# Eval outputs
+eval/results/*
+!eval/results/.gitkeep
+
+# OS
+.DS_Store
