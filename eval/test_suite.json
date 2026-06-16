@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the maximum number of threads per CUDA block?",
+    "answer": "1024"
+  },
+  {
+    "question": "What is a CUDA warp?",
+    "answer": "A warp is a group of 32 threads that execute in lockstep on a single SM."
+  },
+  {
+    "question": "What is the difference between shared memory and global memory in CUDA?",
+    "answer": "Shared memory is on-chip and shared within a thread block; global memory is off-chip and accessible by all threads."
+  },
+  {
+    "question": "How do you synchronize threads within a CUDA block?",
+    "answer": "__syncthreads()"
+  },
+  {
+    "question": "What is CUDA Unified Memory?",
+    "answer": "Unified Memory creates a pool of managed memory accessible by both CPU and GPU with automatic migration."
+  }
+]
